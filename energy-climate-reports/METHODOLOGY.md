@@ -21,6 +21,19 @@ previous calendar month.
 Solar, wind, storage and batteries, grids, hydrogen and ammonia, geothermal, nuclear and fusion,
 carbon capture, EVs and e-mobility, industrial decarbonization, climate software.
 
+## Signal tags (focus: noteworthy events and weak signals)
+- **Noteworthy**: large or market-moving (big rounds, M&A, IPOs, major projects or PPAs, market exits).
+- **Weak signal**: small or early, but possibly a sign of a shift (first-of-kind deal, new entrant,
+  policy or pricing change, pivot, retreat, new market). Each gets a one-line `signal_note`.
+- **Routine**: everything else, kept brief.
+Tags and notes are Claude's judgement, not the source's.
+
+## Data and delivery
+- Master data: `data/announcements.json`, one object per item, all months, feeding the dashboard
+  at https://claude.ai/artifact/Vi3k3Jv3AExu11x7qPKfnD.
+- Each month: report `YYYY-MM.md` in this folder, dashboard data update, and an email to the owner.
+- Runs on the 1st of each month at 06:23 Bangkok time.
+
 ## Rules
 - Each item gets a date, the company, what was announced, size where disclosed, and a source link.
 - Items that only aggregators report, or where sources conflict, are marked **⚠ verify**.
